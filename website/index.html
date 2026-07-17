@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net-Script | CyberSecurity Automation Platform</title>
+  <meta name="description" content="Net-Script is an enterprise-grade, multi-vendor cybersecurity automation platform for path tracing, traffic analysis, and policy provisioning across Cisco, Palo Alto, FortiGate, Juniper, and more." />
+  <meta name="keywords" content="network automation, cybersecurity, path finder, traffic analyzer, policy provisioning, Cisco, Palo Alto, FortiGate, Juniper, NAT, firewall automation" />
+  <meta property="og:title" content="Net-Script | CyberSecurity Automation Platform" />
+  <meta property="og:description" content="Automate your network security across every vendor. Path tracing, traffic analysis, and policy provisioning — all in one platform." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=17" />
+</head>
+<body>
+
+  <!-- =========== NAVIGATION =========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" style="text-decoration: none;">
+        <svg viewBox="0 0 52 40" height="38" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 6px; filter: drop-shadow(0 0 8px rgba(255,255,255,0.1));">
+          <!-- Left Figure -->
+          <circle cx="12" cy="13" r="4" fill="#94A3B8"/>
+          <path d="M6 36 V 26 Q 6 19 12 19 Q 18 19 18 26 V 36 Z" fill="#94A3B8"/>
+          <path d="M12 19 L 12 36" stroke="#0A0E1A" stroke-width="2"/>
+          <polygon points="10.5,21 13.5,21 12.5,29 11.5,29" fill="#E53E3E" />
+
+          <!-- Right Figure -->
+          <circle cx="40" cy="13" r="4" fill="#94A3B8"/>
+          <path d="M34 36 V 26 Q 34 19 40 19 Q 46 19 46 26 V 36 Z" fill="#94A3B8"/>
+          <path d="M40 19 L 40 36" stroke="#0A0E1A" stroke-width="2"/>
+          <polygon points="38.5,21 41.5,21 40.5,29 39.5,29" fill="#E53E3E" />
+
+          <!-- Center Figure -->
+          <circle cx="26" cy="8" r="5" fill="#F8FAFC"/>
+          <path d="M18 36 V 22 Q 18 14 26 14 Q 34 14 34 22 V 36 Z" fill="#F8FAFC"/>
+          <path d="M26 14 L 26 36" stroke="#0A0E1A" stroke-width="2.5"/>
+          <polygon points="24,16 28,16 26.5,27 25.5,27" fill="#E53E3E"/>
+        </svg>
+        <span class="logo-text" style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; font-weight: 800; letter-spacing: -0.02em; color: #F8FAFC;">
+          <span style="color: #E53E3E;">N</span>et-<span style="color: #E53E3E;">S</span>cript
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item">
+          <a href="#features" class="nav-link">Features <span class="nav-arrow" style="font-size: 0.8rem; margin-left: 4px;">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#pathfinder" class="dropdown-link">PathFinder Engine</a>
+            <a href="#analyzer" class="dropdown-link">Traffic Analyzer</a>
+            <a href="#provisioning" class="dropdown-link">Policy Provisioning</a>
+            <a href="#change-mgmt" class="dropdown-link">Change Management</a>
+            <a href="#connectivity-requests" class="dropdown-link">Connectivity Requests</a>
+            <a href="#local-ai" class="dropdown-link">Local AI Assistant</a>
+            <a href="#infrastructure" class="dropdown-link">Infrastructure & Protocols</a>
+            <a href="#workflow" class="dropdown-link">How It Works</a>
+            <a href="#auto-remediation" class="dropdown-link">Auto-Remediation</a>
+            <a href="#bulk-management" class="dropdown-link">Bulk Management</a>
+            <a href="#health-monitoring" class="dropdown-link">State Health Monitoring</a>
+            <a href="#telemetry" class="dropdown-link">Historical Telemetry</a>
+            <a href="#version-control" class="dropdown-link">Version Control & Backups</a>
+            <a href="#dr-sync" class="dropdown-link">DR Sync</a>
+            <a href="#policy-drift" class="dropdown-link">Policy Drift Detection</a>
+            <a href="#policy-optimizer" class="dropdown-link">Policy Optimizer</a>
+            <a href="#governance" class="dropdown-link">Enterprise Governance</a>
+            <a href="#topology" class="dropdown-link">Topology Visuals</a>
+            <a href="#routing-protocols" class="dropdown-link">Routing Protocols</a>
+            <a href="#innovations" class="dropdown-link">Future Roadmap</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="#vendors" class="nav-link">Vendors <span class="nav-arrow" style="font-size: 0.8rem; margin-left: 4px;">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#vendors" class="dropdown-link">Multi-Vendor Matrix</a>
+            <a href="#nat-aware" class="dropdown-link">NAT-Aware Tracing</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="#how-it-works" class="nav-link">How It Works <span class="nav-arrow" style="font-size: 0.8rem; margin-left: 4px;">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#how-it-works" class="dropdown-link">6-Step Workflow</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="#solutions" class="nav-link">Solutions <span class="nav-arrow" style="font-size: 0.8rem; margin-left: 4px;">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#sol-engineers" class="dropdown-link">For Network Engineers</a>
+            <a href="#sol-soc" class="dropdown-link">For Security Operations</a>
+            <a href="#sol-ciso" class="dropdown-link">For Enterprise IT</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About <span class="nav-arrow" style="font-size: 0.8rem; margin-left: 4px;">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#architecture" class="dropdown-link">Architecture</a>
+            <a href="#contact" class="dropdown-link">Contact Us</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-ghost">Request Demo</a>
+        <a href="http://localhost:3000" class="btn btn-primary" target="_blank">Launch App</a>
+      </div>
+
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =========== HERO =========== -->
+  <section id="home" class="hero">
+    <canvas id="networkCanvas" class="network-canvas"></canvas>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge" id="heroBadge">
+          <span class="badge-dot"></span>
+          Enterprise Cybersecurity Automation
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          Automate Your Network Security.<br>
+          <span class="gradient-text">Across Every Vendor.</span>
+        </h1>
+
+        <p class="hero-subtitle" id="heroSubtitle">
+          Net-Script is the only platform that traces paths through NAT, analyzes every firewall, and provisions policies — simultaneously across Cisco, Palo Alto, FortiGate, Juniper, and more.
+        </p>
+
+        <div class="hero-actions" id="heroActions">
+          <a href="#contact" class="btn btn-primary btn-lg">
+            <span>Request a Demo</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3.5 8h9m-4-4.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" transform="rotate(45 8 8)"/></svg>
+            <span>See How It Works</span>
+          </a>
+        </div>
+
+        <div class="hero-stats" id="heroStats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="7">0</span>
+            <span class="stat-label">Vendors Supported</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="1563">0</span>
+            <span class="stat-label">Tests Passing</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="242">0</span>
+            <span class="stat-label">NAT Test Cases</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="0">0</span>
+            <span class="stat-label">Regressions Introduced</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- =========== TRUST BAR =========== -->
+  <section class="trust-bar">
+    <div class="container">
+      <p class="trust-label">Natively supports</p>
+      <div class="vendor-logos">
+        <div class="vendor-logo-item">
+          <span class="vendor-name">Cisco IOS</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">Cisco ASA</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">Cisco FTD</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">Palo Alto</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">FortiGate</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">Juniper SRX</span>
+        </div>
+        <div class="vendor-logo-item">
+          <span class="vendor-name">IOS-XR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== PROBLEM =========== -->
+  <section class="section problems-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The Challenge</span>
+        <h2 class="section-title">Network Security Is Still Manual.<br>It Shouldn't Be.</h2>
+        <p class="section-subtitle">Security engineers waste hours chasing blocked traffic, manually writing ACLs, and losing sight of policies across sprawling multi-vendor networks.</p>
+      </div>
+
+      <div class="problems-grid">
+        <div class="problem-card reveal">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>Chasing Blocked Traffic?</h3>
+          <p>You know traffic is failing, but not which firewall is blocking it, which ACL, or which NAT translation is breaking the flow.</p>
+          <div class="problem-tag">Hours of manual log diving</div>
+        </div>
+
+        <div class="problem-card reveal">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Manual Policy Work?</h3>
+          <p>Pushing the same ACL rules to 15 different firewalls takes hours and introduces errors. Different syntax for every vendor makes it even worse.</p>
+          <div class="problem-tag">Error-prone, repetitive toil</div>
+        </div>
+
+        <div class="problem-card reveal">
+          <div class="problem-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h4"/><path d="M15 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M12 8v8"/><path d="m9 11 3-3 3 3"/></svg>
+          </div>
+          <h3>Can't Trace Through NAT?</h3>
+          <p>Your path tracing tools break at NAT boundaries. You can't see what happens to traffic after a source or destination IP gets translated.</p>
+          <div class="problem-tag">Blind spots at every NAT hop</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== SOLUTION INTRO =========== -->
+  <section class="section solution-intro-section">
+    <div class="container">
+      <div class="solution-intro-inner reveal">
+        <span class="section-tag">The Solution</span>
+        <h2 class="section-title">One Platform. Full Visibility.<br><span class="gradient-text">Total Automation.</span></h2>
+        <p class="section-subtitle">Net-Script gives you a complete end-to-end workflow: discover paths, analyze policies, fix issues, and verify — all in one platform, across every vendor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FEATURES =========== -->
+  <section id="features" class="section features-section">
+    <div class="container">
+
+      <!-- PathFinder Feature -->
+      <div id="pathfinder" class="feature-block reveal">
+        <div class="feature-content">
+          <div class="feature-tag">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+            PathFinder
+          </div>
+          <h2 class="feature-title">Know Your Path.<br>Every Hop. Every Translation.</h2>
+          <p class="feature-description">Net-Script's PathFinder uses advanced BFS graph algorithms to trace the exact route traffic takes through your network — including across NAT boundaries where other tools go blind.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check">✓</span>
+              <span>End-to-end hop-by-hop network path discovery</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>NAT-aware tracing — SNAT, DNAT, Twice-NAT &amp; PAT</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Bidirectional path support and advanced Policy-Based Routing (PBR) — supports source/dest IP and TCP port-level rules seamlessly integrated into provisioning</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Interactive topology visualization</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Works across all 7 supported vendors simultaneously</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: var(--accent-magenta);">✓</span>
+              <span><strong>Intelligent Path Recovery:</strong> Instantly suggests guaranteed alternative working paths if your requested route is blocked.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="path-diagram">
+            <div class="path-node source">
+              <div class="node-icon">🖥️</div>
+              <span>Source<br>10.0.1.5</span>
+            </div>
+            <div class="path-line">
+              <div class="path-pulse"></div>
+              <span class="path-label">Router</span>
+            </div>
+            <div class="path-node firewall">
+              <div class="node-icon">🔥</div>
+              <span>Cisco ASA<br>Firewall</span>
+            </div>
+            <div class="path-line nat">
+              <div class="path-pulse"></div>
+              <span class="path-label nat-label">NAT → 203.0.113.5</span>
+            </div>
+            <div class="path-node fw2">
+              <div class="node-icon">🛡️</div>
+              <span>Palo Alto<br>Firewall</span>
+            </div>
+            <div class="path-line">
+              <div class="path-pulse"></div>
+              <span class="path-label">Router</span>
+            </div>
+            <div class="path-node dest success">
+              <div class="node-icon">🌐</div>
+              <span>Destination<br>Reached ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Path Recovery Showcase -->
+      <div class="recovery-showcase reveal">
+        <div class="recovery-header">
+          <h3>When a path fails, Net-Script hands you the <span style="color: var(--accent-green);">working alternatives.</span></h3>
+          <p>Dead ends are no longer dead ends. If a requested path is unreachable, the engine scans the multi-vendor routing tables to instantly find every alternate path from the source or destination that *is* currently working.</p>
+        </div>
+        <div class="recovery-gallery">
+          <div class="recovery-mockup step-failed">
+            <div class="mockup-label" style="background: rgba(239, 68, 68, 0.15); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.3);">1. Path Not Found</div>
+            <img src="media__1775554784866.png" alt="Path Not Found with Diagnostics" class="rec-img" />
+          </div>
+          <div class="recovery-mockup step-suggested">
+            <div class="mockup-label" style="background: rgba(139, 92, 246, 0.15); color: #8B5CF6; border: 1px solid rgba(139, 92, 246, 0.3);">2. Alternate Paths Suggested</div>
+            <img src="media__1775554807418.png" alt="Working Path Examples" class="rec-img" />
+          </div>
+          <div class="recovery-mockup step-success" style="grid-column: span 2;">
+            <div class="mockup-label" style="background: rgba(16, 185, 129, 0.15); color: #10B981; border: 1px solid rgba(16, 185, 129, 0.3);">3. One-Click Verification (Option A)</div>
+            <img src="media__1775554835792.png" alt="Path Found Topology" class="rec-img full-width-rec" />
+          </div>
+          <div class="recovery-mockup step-success" style="grid-column: span 2;">
+            <div class="mockup-label" style="background: rgba(16, 185, 129, 0.15); color: #10B981; border: 1px solid rgba(16, 185, 129, 0.3);">4. Verified Working Alternative (Option B)</div>
+            <img src="media__1775555551129.png" alt="Verified Working Path" class="rec-img full-width-rec" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Traffic Analyzer Feature -->
+      <div id="analyzer" class="feature-block feature-block-reverse reveal">
+        <div class="feature-content">
+          <div class="feature-tag traffic">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Traffic Analyzer
+          </div>
+          <h2 class="feature-title">From Guessing<br>to Knowing in Seconds.</h2>
+          <p class="feature-description">The Traffic Analyzer evaluates every firewall and ACL in the path, giving you a per-hop verdict — allow or deny — with the exact rule that matched. No more log diving.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Per-hop allow/deny verdict with rule reference</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>ACL &amp; object-group expansion for Cisco IOS</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>NAT-aware evaluation — uses correct pre/post-NAT IPs per vendor</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Confidence levels: HIGH / MEDIUM / LOW per finding</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Forward &amp; reverse path analysis simultaneously</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="analyzer-card">
+            <div class="analyzer-header">
+              <span class="analyzer-title">Traffic Analysis Result</span>
+              <span class="analyzer-route">10.0.1.5 → 192.168.50.10 :443</span>
+            </div>
+            <div class="analyzer-hops">
+              <div class="analyzer-hop">
+                <div class="hop-device">R1-Core</div>
+                <div class="hop-type">Cisco IOS</div>
+                <div class="hop-verdict allow">ALLOW</div>
+                <div class="hop-rule">ACL OUTBOUND permit any</div>
+              </div>
+              <div class="analyzer-hop">
+                <div class="hop-device">ASA-Edge</div>
+                <div class="hop-type">Cisco ASA</div>
+                <div class="hop-verdict allow">ALLOW</div>
+                <div class="hop-rule">access-list OUTSIDE_IN permit tcp host 203.0.113.5 any eq 443</div>
+              </div>
+              <div class="analyzer-hop blocked">
+                <div class="hop-device">PA-FW1</div>
+                <div class="hop-type">Palo Alto</div>
+                <div class="hop-verdict deny">DENY</div>
+                <div class="hop-rule">Rule: block-unknown-src (explicit deny)</div>
+              </div>
+            </div>
+            <div class="analyzer-footer">
+              <span class="verdict-final deny">⛔ Traffic Blocked at PA-FW1</span>
+              <span class="verdict-confidence">Confidence: HIGH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Policy Provisioning Feature -->
+      <div id="provisioning" class="feature-block reveal">
+        <div class="feature-content">
+          <div class="feature-tag provision">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/></svg>
+            Policy Provisioning
+          </div>
+          <h2 class="feature-title">Push Policies Everywhere.<br>Once.</h2>
+          <p class="feature-description">Net-Script's Policy Provisioning engine generates and deploys vendor-specific security rules to every firewall in the path simultaneously — with previews before you push.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Multi-vendor push: Cisco ACL, ASA, Palo Alto, FortiGate, SRX, FTD</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Preview mode — see generated rules before deploying</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Bulk provisioning for large-scale policy changes</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>NAT-aware provisioning — uses correct IPs per firewall position</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span>Rollback support and full audit trail</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span><strong>Policy Reuse Engine:</strong> 3-stage intelligence prevents policy sprawl by merging new rules into existing policies</span>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <span><strong>Custom Naming:</strong> Configurable naming templates for policies, addresses, and services per vendor</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="provision-diagram">
+            <div class="provision-center">
+              <div class="provision-source">
+                <div class="provision-policy">
+                  <div class="policy-header">New Policy</div>
+                  <div class="policy-body">
+                    <span class="policy-field">SRC: 10.0.1.0/24</span>
+                    <span class="policy-field">DST: 192.168.50.10</span>
+                    <span class="policy-field">PORT: TCP/443</span>
+                    <span class="policy-field">ACTION: ALLOW</span>
+                  </div>
+                </div>
+              </div>
+              <div class="provision-arrows">
+                <div class="prov-arrow">
+                  <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Cisco IOS ACL</span>
+                </div>
+                <div class="prov-arrow">
+                  <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Cisco ASA Rule</span>
+                </div>
+                <div class="prov-arrow">
+                  <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#E53E3E" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Palo Alto Policy</span>
+                </div>
+                <div class="prov-arrow">
+                  <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>FortiGate Policy</span>
+                </div>
+                <div class="prov-arrow">
+                  <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Juniper SRX Rule</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Change Management Feature -->
+      <div id="change-mgmt" class="feature-block feature-block-reverse reveal">
+        <div class="feature-content">
+          <div class="feature-tag" style="color: #2563EB; background: rgba(37, 99, 235, 0.1); border-color: rgba(37, 99, 235, 0.25);">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/></svg>
+            Change Management
+          </div>
+          <h2 class="feature-title">ITSM Integration &<br>Automated Risk Scoring.</h2>
+          <p class="feature-description">Every automated action belongs to a proper Change Request state machine. Bidirectionally sync with ServiceNow/Jira, calculate pre-provisioning Risk Scores based on source breadth and port sensitivity, and automate safe deployments.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check" style="color: #2563EB;">✓</span>
+              <span>Bidirectional Ticket Sync: ServiceNow, Jira, and Remedy</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #2563EB;">✓</span>
+              <span>Risk Assessment: Auto-calculates Low/Medium/Critical exposure</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #2563EB;">✓</span>
+              <span>Role segregation ensures requesters and approvers are strictly separated</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #2563EB;">✓</span>
+              <span>Idempotent execution guard prevents duplicate operations</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="analyzer-card" style="border-color: rgba(37, 99, 235, 0.3);">
+            <div class="analyzer-header" style="background: rgba(37, 99, 235, 0.08);">
+              <span class="analyzer-title">ITSM Sync: ServiceNow CHG-99214</span>
+              <span class="analyzer-route">Status: EXECUTING</span>
+            </div>
+            <div class="analyzer-hops">
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                 <span class="v-allow" style="background: #6B7280; color: #fff; border:none; border-radius: 4px; padding: 2px 6px;">TICKET OPEN</span>
+                 <div class="hop-rule" style="margin-left: 10px;">ServiceNow Webhook Received</div>
+              </div>
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                 <span class="v-allow" style="background: var(--accent-green); color: #fff; border:none; border-radius: 4px; padding: 2px 6px;">LOW RISK (12/100)</span>
+                 <div class="hop-rule" style="margin-left: 10px;">Automated Risk Scoring Engine</div>
+              </div>
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                 <span class="v-allow" style="background: var(--accent-blue); color: #fff; border:none; border-radius: 4px; padding: 2px 6px;">APPROVED</span>
+                 <div class="hop-rule" style="margin-left: 10px;">Automated Approval via Policy</div>
+              </div>
+              <div class="analyzer-hop blocked" style="grid-template-columns: auto 1fr; background: rgba(37, 99, 235, 0.1); border-color: var(--primary);">
+                 <span class="v-allow" style="background: var(--primary); color: #fff; border:none; border-radius: 4px; padding: 2px 6px; box-shadow: 0 0 10px var(--primary);">EXECUTING</span>
+                 <div class="hop-rule" style="margin-left: 10px; color: var(--text-primary);">Provisioning rules across 4 vendors...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Connectivity Requests Feature -->
+      <div id="connectivity-requests" class="feature-block feature-block-reverse reveal">
+        <div class="feature-content">
+          <div class="feature-tag" style="color: #F59E0B; background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25);">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4z" clip-rule="evenodd"/></svg>
+            Connectivity Requests
+          </div>
+          <h2 class="feature-title">One Request.<br>Every Path. Every Fix.</h2>
+          <p class="feature-description">Submit multiple sources, destinations, and ports in a single Connectivity Request. The platform automatically traces every path, analyzes every firewall, generates consolidated policies, and provisions fixes — all through one unified approval workflow.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check" style="color: #F59E0B;">✓</span>
+              <span>Multi-source × Multi-destination × Multi-port in a single request</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #F59E0B;">✓</span>
+              <span>Automated PathFinder + Traffic Analyzer per flow combination</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #F59E0B;">✓</span>
+              <span>Consolidated policies with dry-run command preview before deployment</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #F59E0B;">✓</span>
+              <span>Integrated approval workflow with risk scoring and audit trail</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #F59E0B;">✓</span>
+              <span>Auto-creates rule ownership + triggers DR replication post-provisioning</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="analyzer-card" style="border-color: rgba(245, 158, 11, 0.3);">
+            <div class="analyzer-header" style="background: rgba(245, 158, 11, 0.08);">
+              <span class="analyzer-title">Connectivity Request CR-2026-0042</span>
+              <span class="analyzer-route" style="color: #FCD34D;">Status: Analyzing</span>
+            </div>
+            <div class="analyzer-hops">
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                <span class="v-allow" style="background: #6B7280; color: #fff; border: none; border-radius: 4px; padding: 2px 6px;">DRAFT</span>
+                <div class="hop-rule" style="margin-left: 10px;">3 Sources × 2 Destinations × 4 Ports</div>
+              </div>
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                <span class="v-allow" style="background: #F59E0B; color: #fff; border: none; border-radius: 4px; padding: 2px 6px;">ANALYZING</span>
+                <div class="hop-rule" style="margin-left: 10px;">24 flows traced, 6 firewalls evaluated</div>
+              </div>
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr;">
+                <span class="v-allow" style="background: var(--accent-green); color: #fff; border: none; border-radius: 4px; padding: 2px 6px;">CONSOLIDATED</span>
+                <div class="hop-rule" style="margin-left: 10px;">4 policies generated across 3 vendors</div>
+              </div>
+              <div class="analyzer-hop" style="grid-template-columns: auto 1fr; opacity: 0.5;">
+                <span class="v-allow" style="background: #374151; color: #9CA3AF; border: none; border-radius: 4px; padding: 2px 6px;">PENDING</span>
+                <div class="hop-rule" style="margin-left: 10px; color: var(--text-tertiary);">Awaiting approval → Provision → Verify</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Local AI Feature -->
+      <div id="local-ai" class="feature-block reveal">
+        <div class="feature-content">
+          <div class="feature-tag ai-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12 2.1 7.1"/><path d="M12 12l9.9 4.9"/></svg>
+            Net-Script AI
+          </div>
+          <h2 class="feature-title">Air-Gapped Local<br><span class="gradient-text gradient-ai">AI Assistant.</span></h2>
+          <p class="feature-description">The only enterprise cybersecurity platform with a 100% local, air-gapped AI powered by Ollama and Llama 3. Ask complex networking queries without leaking your data to public APIs.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check" style="color: #8B5CF6;">✓</span>
+              <span>Zero Data Leakage: Your network topology and firewall rules never leave your server.</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #8B5CF6;">✓</span>
+              <span>Natural Language Intent: "Block IPs from Russia" is translated into automated vendor-specific workflows.</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: #8B5CF6;">✓</span>
+              <span>No Cloud API Costs: Runs entirely on your own CPU/GPU hardware.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="analyzer-card ai-card">
+            <div class="analyzer-header ai-header">
+              <span class="analyzer-title">Net-Script AI Assistant</span>
+              <span class="analyzer-route" style="color: #C4B5FD;">Model: Llama 3 (Local API)</span>
+            </div>
+            <div class="analyzer-hops">
+               <div class="analyzer-hop ai-msg-user">
+                 <div class="hop-rule ai-text">Is traffic from 10.0.1.0/24 to HR-DB allowed?</div>
+                 <span class="v-allow ai-badge-user">USER</span>
+               </div>
+               <div class="analyzer-hop ai-msg-ai">
+                 <span class="v-allow ai-badge-ai">AI</span>
+                 <div class="hop-rule ai-text-reply">Yes, it is allowed by Palo Alto rule "Allow_Int" but blocked at the FortiGate DMZ by implicit deny. Would you like me to draft a provisioning fix?</div>
+               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== NAT DIFFERENTIATOR =========== -->
+  <section id="nat-aware" class="section nat-section">
+    <div class="container">
+      <div class="nat-inner reveal">
+        <div class="nat-badge">⭐ Industry Differentiator</div>
+        <h2 class="section-title">The Only Platform with<br><span class="gradient-text">True NAT-Aware Path Tracing</span></h2>
+        <p class="section-subtitle">Other tools stop at NAT boundaries. Net-Script translates IPs at each hop, evaluates policies with the correct pre/post-NAT addresses per vendor, and traces the complete path — no matter how complex.</p>
+
+        <div class="nat-types">
+          <div class="nat-type-card reveal">
+            <div class="nat-type-icon">→</div>
+            <h4>Source NAT (SNAT)</h4>
+            <p>Tracks source IP translations as traffic exits through NAT devices</p>
+          </div>
+          <div class="nat-type-card reveal">
+            <div class="nat-type-icon">←</div>
+            <h4>Destination NAT (DNAT)</h4>
+            <p>Follows destination IP translations for inbound traffic to servers</p>
+          </div>
+          <div class="nat-type-card reveal">
+            <div class="nat-type-icon">⇄</div>
+            <h4>Twice NAT</h4>
+            <p>Handles simultaneous source + destination translation in one rule</p>
+          </div>
+          <div class="nat-type-card reveal">
+            <div class="nat-type-icon">∞</div>
+            <h4>Port Address Translation</h4>
+            <p>PAT/overload support — stores port data for full NAT visibility</p>
+          </div>
+        </div>
+
+        <div class="nat-vendor-note reveal">
+          <span>Fully supported across:</span>
+          <div class="nat-vendor-chips">
+            <span class="chip">Cisco IOS</span>
+            <span class="chip">Cisco ASA</span>
+            <span class="chip">Cisco FTD</span>
+            <span class="chip">Palo Alto</span>
+            <span class="chip">FortiGate</span>
+            <span class="chip">Juniper SRX</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== INFRASTRUCTURE & PROTOCOLS =========== -->
+  <section id="infrastructure" class="section infra-section" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(16, 185, 129, 0.1); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.25);">Enterprise Foundations</span>
+        <h2 class="section-title">Built for Complex,<br>High-Availability Networks.</h2>
+        <p class="section-subtitle">Beyond simple scripts, Net-Script natively handles advanced enterprise routing protocols, high-availability clusters, and telemetry data tracking layers.</p>
+      </div>
+
+      <div class="infra-grid">
+        <div class="infra-card reveal">
+          <div class="infra-icon" style="background: rgba(37, 99, 235, 0.15); color: var(--primary);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>FHRP (HSRP & VRRP)</h3>
+          <p>Dynamically resolves Active/Standby states for gateways and automatically overrides physical MAC addresses with Virtual MACs during path calculations.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.1s">
+          <div class="infra-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
+          </div>
+          <h3>HA Synchronization</h3>
+          <p>Vendor-agnostic High Availability state tracking. The engine checks active/passive cluster states across Cisco, FortiGate, and Palo Alto before taking action.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.2s">
+          <div class="infra-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-yellow);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Data Collection Tracking</h3>
+          <p>Centralized monitoring dashboard securely tracking configuration ingestion health, parsed dataset readiness, and real-time topology ingestion metrics.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.3s">
+          <div class="infra-icon" style="background: rgba(139, 92, 246, 0.15); color: #8B5CF6;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3>MPLS L3VPN Support</h3>
+          <p>Deep support for advanced provider architectures. Calculates end-to-end paths across complex multi-VRF environments and nested MPLS label networks.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.4s">
+          <div class="infra-icon" style="background: rgba(236, 72, 153, 0.15); color: #EC4899;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          </div>
+          <h3>Enterprise NAT Awareness</h3>
+          <p>Traditional scripts completely break on NAT. Our engine seamlessly maps both Source and Destination translations (including PAT/Overload) directly during traffic calculations.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.5s">
+          <div class="infra-icon" style="background: rgba(14, 165, 233, 0.15); color: #0EA5E9;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </div>
+          <h3>Policy-Based Routing (PBR)</h3>
+          <p>Native protocol handling that respects PBR next-hop overrides instead of blindly following standard routing tables. Fully supported across 7 routing and firewall vendors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== VENDORS =========== -->
+  <section id="vendors" class="section vendors-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Multi-Vendor Support</span>
+        <h2 class="section-title">Built for Real Networks.<br>Every Vendor. Every Model.</h2>
+        <p class="section-subtitle">Net-Script connects natively to each vendor using the right protocol — SSH, REST API, XML API, NETCONF, or FMC API — with no additional adapters required.</p>
+      </div>
+
+      <div class="vendor-matrix reveal">
+        <div class="matrix-header">
+          <div class="matrix-cell-label">Vendor</div>
+          <div class="matrix-cell">Path Tracing</div>
+          <div class="matrix-cell">Traffic Analysis</div>
+          <div class="matrix-cell">Policy Provision</div>
+          <div class="matrix-cell">NAT Support</div>
+          <div class="matrix-cell">Connection</div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge cisco">CISCO</span>
+            Cisco IOS / IOS-XE
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>SSH</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge cisco">CISCO</span>
+            Cisco ASA
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>SSH</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge cisco">CISCO</span>
+            Cisco FTD / FMC
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>FMC API</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge cisco">CISCO</span>
+            Cisco IOS-XR
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-partial">—</span></div>
+          <div class="matrix-cell"><code>SSH</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge palo">PALO</span>
+            Palo Alto NGFW
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>XML API</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge forti">FORTI</span>
+            Fortinet FortiGate
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>REST API</code></div>
+        </div>
+        <div class="matrix-row reveal">
+          <div class="matrix-cell-label">
+            <span class="vendor-badge juniper">JNPR</span>
+            Juniper SRX
+          </div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><span class="check-yes">✓</span></div>
+          <div class="matrix-cell"><code>NETCONF / PyEZ</code></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== HOW IT WORKS =========== -->
+  <section id="how-it-works" class="section howworks-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Workflow</span>
+        <h2 class="section-title">Six Steps from Problem<br>to Resolution</h2>
+        <p class="section-subtitle">A complete end-to-end workflow — from discovering your network to verifying that traffic flows correctly after policy changes.</p>
+      </div>
+
+      <div class="steps-container">
+        <div class="step reveal">
+          <div class="step-number">01</div>
+          <div class="step-content" style="flex: 1;">
+            <h3>Connect Your Devices & Deep Diagnostics</h3>
+            <p>Net-Script performs a multi-stage connection validation — scanning network reachability, executing protocol/port checks (SSH/API/NETCONF), and dynamically authenticating credentials to ensure 100% device readiness before pushing automation.</p>
+            <div class="step-img-wrapper">
+              <img src="media__1775560022614.png" alt="Multi-stage Connection Diagnostics" class="step-screenshot" />
+            </div>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-number">02</div>
+          <div class="step-content" style="flex: 1;">
+            <h3>Collect Network State</h3>
+            <p>Net-Script securely interrogates each device to pull interfaces, routing tables, ACLs, and NAT rules. The real-time Data Statistics dashboard proves exactly what was successfully ingested.</p>
+            <div class="step-img-wrapper">
+              <img src="media__1775560581134.png" alt="Data Statistics Dashboard" class="step-screenshot" />
+            </div>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Trace the Path & Auto-Fix</h3>
+            <p>Enter source/destination IPs to run BFS graph algorithms tracing the route — including NAT translations. We additionally support <strong>automated routing fixes</strong> via static routing configs across all vendors. When routing issues are discovered, the engine proposes topology-aware or subnet-aware fixes with L3 relationship control (modifying the proposed next-hop IP and egress interface).</p>
+            <div class="step-code"><code>10.0.1.5 → 192.168.50.10</code></div>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Analyze Traffic</h3>
+            <p>The Traffic Analyzer evaluates every firewall in the discovered path, expanding ACLs and object-groups, applying NAT-aware IP lookups, and returning a per-hop verdict.</p>
+            <div class="step-verdict"><span class="v-allow">ALLOW</span> <span class="v-allow">ALLOW</span> <span class="v-deny">DENY ← Here</span></div>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Provision the Fix</h3>
+            <p>With one click, Net-Script generates and deploys the correct vendor-specific rule to every blocking firewall — using the right pre/post-NAT IPs for each device position.</p>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <h3>Verify &amp; Done</h3>
+            <p>Re-run PathFinder and Traffic Analyzer to confirm that all firewalls now show ALLOW and traffic flows successfully. Full audit trail recorded.</p>
+            <div class="step-verdict"><span class="v-allow">ALLOW</span> <span class="v-allow">ALLOW</span> <span class="v-allow">ALLOW ✓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== INTELLIGENT AUTO-REMEDIATION =========== -->
+  <section id="auto-remediation" class="section remediation-section" style="background: rgba(10, 15, 28, 0.7); box-shadow: inset 0 10px 30px rgba(0,0,0,0.5);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(34, 197, 94, 0.1); color: #22C55E; border: 1px solid rgba(34, 197, 94, 0.25);">Self-Healing Network</span>
+        <h2 class="section-title">Intelligent Auto-Remediation <br>& Automated Fixes.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Don't just discover routing blackholes—heal them. The platform mathematically computes zero-risk fixes using <em>Destination-Aware Sibling Subnet</em> validation and deploys them with automatic rollback guarantees.</p>
+      </div>
+
+      <div class="remediation-pipeline reveal">
+        <!-- Step 1 -->
+        <div class="rem-step">
+            <div class="rem-content">
+                <h3>1. Discovery & Intelligence</h3>
+                <p>When PathFinder hits a dead-end, it scans the destination device's sibling subnets to perfectly deduce the missing next-hop and interface.</p>
+                <div class="rem-image-stack">
+                    <img src="media__1775586683047.png" alt="Path Not Found / Auto Fix Available" class="rem-base-img" />
+                    <img src="media__1775586768554.png" alt="Validation Details" class="rem-float-img rem-float-1" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="rem-step">
+            <div class="rem-content">
+                <h3>2. Pre-Flight Safety Checks</h3>
+                <p>No blind executions. The engine presents the exact CLI commands, confirms a Low-Risk assessment, and locks in a pre-execution rollback config.</p>
+                <div class="rem-image-stack">
+                    <img src="media__1775586801891.png" alt="Confirm Auto-Fix" style="width:100%; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.4);" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="rem-step">
+            <div class="rem-content">
+                <h3>3. Execution & Verification</h3>
+                <p>The fix is deployed fully-threaded. The platform immediately re-runs Traffic Analysis to guarantee a 100% verified resolution.</p>
+                <div class="rem-image-stack">
+                    <img src="media__1775586819861.png" alt="Execution Complete" class="rem-base-img" />
+                    <img src="media__1775586829926.png" alt="Verification Success" class="rem-float-img rem-float-2" />
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== BULK MANAGEMENT & REPORTING =========== -->
+  <section id="bulk-management" class="section bulk-section" style="background: rgba(15, 23, 42, 0.4);">
+    <div class="container">
+      <div class="bulk-container reveal">
+        <div class="bulk-content">
+          <span class="section-tag" style="background: rgba(37, 99, 235, 0.1); color: var(--accent-blue); border: 1px solid rgba(37, 99, 235, 0.25);">Management Dashboard</span>
+          <h2 class="section-title" style="margin-bottom: 20px;">Centralized Device Groups<br>& Bulk Execution.</h2>
+          <p class="feature-description" style="margin-bottom: 30px;">
+            Scaling from 10 to 10,000 devices is effortless. Organize firewalls, switches, and routers into logical Device Groups. Perform bulk actions across your entire infrastructure instance inside the clean UI.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="feat-check" style="color: var(--accent-blue);">✓</span>
+              <span><strong>Bulk Device Import:</strong> Seamlessly onboard hundreds of routers and firewalls instantly via a standardized CSV template containing IPs and credentials.</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: var(--accent-blue);">✓</span>
+              <span><strong>Device Grouping:</strong> Logically tag instances (e.g. <code>ASA-HA</code>) for instant filtering.</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: var(--accent-blue);">✓</span>
+              <span><strong>Bulk Automation:</strong> Easily trigger data collection or fully threaded connectivity tests across entire groups with zero CLI inputs.</span>
+            </li>
+            <li>
+              <span class="feat-check" style="color: var(--accent-blue);">✓</span>
+              <span><strong>Compliance CSV Exports:</strong> Generate structured one-click CSV reports for both configuration collections and connectivity diagnostics.</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="bulk-visual">
+          <div class="dashboard-gallery">
+            <!-- 1. Background Main Dashboard -->
+            <img src="media__1775553379717.png" alt="Device Analytics Dashboard" class="dash-img base-dash" />
+            <!-- 2. Create Group Modal (floating top right) -->
+            <img src="media__1775563813138.png" alt="Bulk Device Import Modal" class="dash-img float-dialog" />
+            <!-- 3. Bulk Action bar (floating bottom center) -->
+            <img src="media__1775553425104.png" alt="Bulk Device Actions" class="dash-img float-bar" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== STATE HEALTH MONITORING =========== -->
+  <section id="health-monitoring" class="section health-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(16, 185, 129, 0.1); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.25);">Closed-Loop Safety</span>
+        <h2 class="section-title">Automated State Health <br>& Anomaly Detection.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Net-Script is completely state-aware. It tracks thousands of metrics on every collection cycle to dynamically establish baselines. If a switch loses 60% of its routes or an interface drops, the engine immediately halts and flags the anomaly.</p>
+      </div>
+
+      <div class="health-grid reveal">
+        <!-- Healthy State Wrapper -->
+        <div class="health-pane pane-healthy">
+          <div class="pane-header">
+            <h3><span class="status-dot green"></span> Baseline Established</h3>
+            <p>Data successfully collected. All routes, interfaces, and VRFs successfully baselined as healthy.</p>
+          </div>
+          <div class="pane-stack">
+            <img src="media__1775560648802.png" alt="Healthy Device List" class="pane-img list-img" />
+            <img src="media__1775560756389.png" alt="Healthy Metric Comparison" class="pane-img modal-img" />
+          </div>
+        </div>
+
+        <!-- Anomaly State Wrapper -->
+        <div class="health-pane pane-anomaly">
+          <div class="pane-header">
+            <h3><span class="status-dot yellow"></span> Anomaly Detected!</h3>
+            <p>During the next collection cycle, Net-Script detected a critical -63% drop in active routes.</p>
+          </div>
+          <div class="pane-stack">
+            <img src="media__1775560869468.png" alt="Warning Device List" class="pane-img list-img" />
+            <img src="media__1775560856231.png" alt="Anomaly Metric Comparison" class="pane-img modal-img alert-glow" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== HISTORICAL TELEMETRY =========== -->
+  <section id="telemetry" class="section telemetry-section" style="background: rgba(10, 15, 28, 0.5);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(139, 92, 246, 0.1); color: #8B5CF6; border: 1px solid rgba(139, 92, 246, 0.25);">Analytics & Telemetry</span>
+        <h2 class="section-title">Historical Collection Tracking <br>& Fault-Tolerant State.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Because networks are inherently unstable, Net-Script is fully fault-tolerant. We track deep ingestion metrics over time and seamlessly fall back to "last-known-good" configurations if a device goes offline.</p>
+      </div>
+
+      <div class="telemetry-grid reveal">
+        <!-- Stale Data Feature -->
+        <div class="telemetry-card">
+          <div class="telemetry-text">
+            <h3>Fault-Tolerant "Stale Data" Retention</h3>
+            <p>If a router crashes or becomes unreachable during collection, the platform doesn’t blind the automation engine. It safely caches the last known healthy state, flags it as <strong>Stale</strong>, and ensures uninterrupted Path Analysis algorithms against the last known topology.</p>
+          </div>
+          <div class="telemetry-visual">
+            <img src="media__1775561679017.png" alt="Stale Data Devices" class="tele-main-img" />
+          </div>
+        </div>
+
+        <!-- Collection Tracking Feature -->
+        <div class="telemetry-card reverse-card">
+          <div class="telemetry-visual stack-visual">
+            <img src="media__1775561868334.png" alt="Collection Tracking Table" class="tele-main-img tracking-bg" />
+            <img src="media__1775561914679.png" alt="PA-Active Success Graph" class="tele-float-img float-1" />
+            <img src="media__1775561956157.png" alt="R1 Failure Graph" class="tele-float-img float-2" />
+          </div>
+          <div class="telemetry-text">
+            <h3>Historical Telemetry & Success Rates</h3>
+            <p>Every single connection, packet, and baseline ingestion is graphed historically. Instantly view exactly which devices have reliable connectivity and which suffer from SSH/API timeouts via deep sparkline success rates and per-run logs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== VERSION CONTROL & BACKUPS =========== -->
+  <section id="version-control" class="section vc-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(16, 185, 129, 0.1); color: #10B981; border: 1px solid rgba(16, 185, 129, 0.25);">Source of Truth</span>
+        <h2 class="section-title">Network Version Control <br>& Automated Backups.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Ensure compliance and rapid rollback. Treat your infrastructure like code with deep configuration diffing, automatic state backups, and certified exact-match validation to detect configuration drift instantly.</p>
+      </div>
+
+      <div class="vc-grid reveal">
+        <div class="vc-main">
+            <h3>Automated Backup Vault</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 25px;">Safely store thousands of historical configurations. Perform ad-hoc bulk backups or rely on scheduled collections to ensure you are never caught without a fallback state.</p>
+            <div class="vc-primary-visual">
+                <img src="media__1775568071160.png" alt="Configuration Backup Vault" class="vc-main-dash" />
+            </div>
+        </div>
+        
+        <div class="vc-sidebar">
+            <div class="vc-card line-diff">
+                <h4>Line-By-Line Drift Detection</h4>
+                <p>Instantly compare any two states to identify dangerous additions or deletions across your fleet.</p>
+                <img src="media__1775568152510.png" alt="Configuration Diff Comparator" />
+            </div>
+            
+            <div class="vc-stack">
+                <div class="vc-card state-match">
+                    <img src="media__1775568125951.png" alt="Configurations are Identical" />
+                </div>
+                
+                <div class="vc-card state-restore">
+                    <p style="margin-bottom: 10px; font-size: 0.95rem; color: var(--text-primary);"><strong>Safe Rollbacks</strong></p>
+                    <img src="media__1775568176560.png" alt="Restore Configuration Warning" />
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== POLICY OPTIMIZER & COMPLIANCE =========== -->
+  <section id="policy-optimizer" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(234, 179, 8, 0.1); color: #EAB308; border: 1px solid rgba(234, 179, 8, 0.25);">Compliance & Hygiene</span>
+        <h2 class="section-title">Policy Optimizer &<br>Rule Lifecycle Engine.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Keep your firewalls lean and compliant. The engine automatically evaluates rules against 34 distinct compliance and security metrics, while managing the entire PCI-DSS expiration and recertification lifecycle.</p>
+      </div>
+      <div class="tech-grid reveal">
+        <div class="tech-item" style="text-align: left; align-items: flex-start; padding: 2rem; background: rgba(15, 23, 42, 0.8);">
+          <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">🔍 34-Point Hygiene Check</h4>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">Scans policies to identify fully shadowed rules, redundant overlaps, overly permissive "Any-Any" rules, and performance-draining definitions.</p>
+        </div>
+        <div class="tech-item" style="text-align: left; align-items: flex-start; padding: 2rem; background: rgba(15, 23, 42, 0.8);">
+          <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">⏳ Automated Recertification</h4>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">Enforces SOX and PCI-DSS compliance by auto-generating recertification tasks the moment rules approach their expiration dates.</p>
+        </div>
+        <div class="tech-item" style="text-align: left; align-items: flex-start; padding: 2rem; background: rgba(15, 23, 42, 0.8);">
+          <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">🗑️ Decommissioning Workflows</h4>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">Instantly locates any IP or Server across all managed firewalls, generates a targeted removal plan, and safely purges dead access.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== DR SYNC =========== -->
+  <section id="dr-sync" class="section" style="background: rgba(15, 23, 42, 0.5);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(6, 182, 212, 0.1); color: #06B6D4; border: 1px solid rgba(6, 182, 212, 0.25);">Disaster Recovery</span>
+        <h2 class="section-title">DC/DR Policy Synchronization<br>& Auto-Replication.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Keep your disaster recovery site in perfect sync. Net-Script automatically replicates provisioned policies from your primary datacenter to DR firewalls — with intelligent translation mapping and continuous parity monitoring.</p>
+      </div>
+
+      <div class="infra-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <div class="infra-card reveal">
+          <div class="infra-icon" style="background: rgba(6, 182, 212, 0.15); color: #06B6D4;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>
+          </div>
+          <h3>Auto-Replication</h3>
+          <p>When a policy is provisioned on a DC firewall, Net-Script detects the DR pair, applies translation maps, and auto-provisions the equivalent rule on DR — zero manual effort.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.1s">
+          <div class="infra-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Parity Scoring</h3>
+          <p>Continuously measures how aligned DC and DR policies are with a 0–100% parity score. Scheduled checks with email alerting when parity drops below threshold.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.2s">
+          <div class="infra-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-yellow);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Translation Maps</h3>
+          <p>Maps DC-specific object names and IP addresses to DR equivalents. Policies are translated before comparison and replication — network-aware, not just copy-paste.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.3s">
+          <div class="infra-icon" style="background: rgba(139, 92, 246, 0.15); color: #8B5CF6;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Exception Management</h3>
+          <p>Exclude specific policies from comparison and replication using exact match or glob patterns. Visual editor with instant preview for fine-grained exception control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== POLICY DRIFT DETECTION =========== -->
+  <section id="policy-drift" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(239, 68, 68, 0.1); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.25);">Compliance Monitoring</span>
+        <h2 class="section-title">Policy Drift Detection<br>& Baseline Compliance.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Detect unauthorized firewall changes instantly. Net-Script snapshots your known-good policy state, then automatically compares every collection cycle — flagging added, removed, or modified rules with severity-based classification.</p>
+      </div>
+
+      <div class="infra-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <div class="infra-card reveal">
+          <div class="infra-icon" style="background: rgba(239, 68, 68, 0.15); color: #EF4444;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><circle cx="12" cy="12" r="10"/></svg>
+          </div>
+          <h3>Automatic Drift Detection</h3>
+          <p>After every device collection, post-collection hooks automatically compare current policies against baselines. Zero manual effort — drift is surfaced immediately.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.1s">
+          <div class="infra-icon" style="background: rgba(245, 158, 11, 0.15); color: #F59E0B;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h3>Severity Classification</h3>
+          <p>Changes classified as Info (metadata), Warning (rule additions), or Critical (new allow-any rules, action changes). Compliance score calculated per device.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.2s">
+          <div class="infra-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          </div>
+          <h3>Auto-Baselining</h3>
+          <p>After successful policy provisioning, baselines are automatically updated to include the new rules. Ensures provisioned changes become the new "known-good" state.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.3s">
+          <div class="infra-icon" style="background: rgba(139, 92, 246, 0.15); color: #8B5CF6;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3>HA-Aware Compliance</h3>
+          <p>Detects policy desync between HA firewall members. Cross-member comparison with worst-score aggregation ensures no HA peer falls out of compliance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== ENTERPRISE GOVERNANCE =========== -->
+  <section id="governance" class="section" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(99, 102, 241, 0.1); color: #6366F1; border: 1px solid rgba(99, 102, 241, 0.25);">Enterprise Governance</span>
+        <h2 class="section-title">Enterprise-Grade Controls<br>& Operational Visibility.</h2>
+        <p class="section-subtitle">Beyond automation, Net-Script provides the governance controls, scheduling safeguards, naming standards, and audit trail that enterprises demand for production deployments.</p>
+      </div>
+
+      <div class="infra-grid">
+        <div class="infra-card reveal">
+          <div class="infra-icon" style="background: rgba(99, 102, 241, 0.15); color: #6366F1;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Role-Based Access (RBAC)</h3>
+          <p>Four hierarchical roles — Viewer, Operator, Approver, Admin — with per-endpoint enforcement, segregation of duties, and a role-aware UI that hides unauthorized actions.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.1s">
+          <div class="infra-icon" style="background: rgba(245, 158, 11, 0.15); color: #F59E0B;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Maintenance Windows</h3>
+          <p>Schedule one-time or recurring change windows with three enforcement modes (Warn, Soft, Strict). Block provisioning outside approved times with auto-generated announcements.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.2s">
+          <div class="infra-icon" style="background: rgba(239, 68, 68, 0.15); color: #EF4444;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h3>Alarms & Audit Trail</h3>
+          <p>Centralized system event log capturing every collection, provisioning, DR sync, and drift event. Filter by category, severity, and time range with full JSON detail views.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.3s">
+          <div class="infra-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Policy Reuse Engine</h3>
+          <p>Intelligent 3-stage engine that prevents policy sprawl by merging new rules into existing policies. Combined with customizable naming templates for all provisioned objects.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.4s">
+          <div class="infra-icon" style="background: rgba(236, 72, 153, 0.15); color: #EC4899;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Provisioning Templates</h3>
+          <p>Save successful bulk provisioning jobs as reusable templates. One-click apply with override support, category tags, and visibility control for team-wide sharing.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.5s">
+          <div class="infra-icon" style="background: rgba(14, 165, 233, 0.15); color: #0EA5E9;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Credential Vault</h3>
+          <p>All device and ITSM credentials encrypted at rest with Fernet AES-128. Credentials never exposed via API — same enterprise-grade encryption for ITSM tokens and device passwords.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== TOPOLOGY VISUALIZATION =========== -->
+  <section id="topology" class="section topology-section" style="background: linear-gradient(180deg, var(--bg-color) 0%, rgba(15, 23, 42, 0.6) 100%);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(59, 130, 246, 0.1); color: #3B82F6; border: 1px solid rgba(59, 130, 246, 0.25);">Advanced Visualization</span>
+        <h2 class="section-title">Dynamic Interactive Topology <br>& Security Overlays.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Stop staring at CLI outputs. Net-Script builds a fully interactive D3 graph of your entire network, featuring animated path traces, HA group bubbles, and live hit-count heatmaps overlaid directly onto links.</p>
+      </div>
+      
+      <div class="topology-css-graph reveal" style="height: 520px; padding: 20px;">
+        <!-- SVG Network Topology -->
+        <svg viewBox="0 0 900 460" width="100%" height="100%" style="position: relative; z-index: 2;" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Animated dash for active path -->
+            <linearGradient id="linkGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color: #3B82F6; stop-opacity: 0.7"/>
+              <stop offset="100%" style="stop-color: #06B6D4; stop-opacity: 0.7"/>
+            </linearGradient>
+            <linearGradient id="linkGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color: #10B981; stop-opacity: 0.6"/>
+              <stop offset="100%" style="stop-color: #3B82F6; stop-opacity: 0.6"/>
+            </linearGradient>
+            <linearGradient id="pathGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color: #F59E0B; stop-opacity: 1"/>
+              <stop offset="100%" style="stop-color: #EF4444; stop-opacity: 1"/>
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="3" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <filter id="glowStrong">
+              <feGaussianBlur stdDeviation="5" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- HA Cluster Bubble -->
+          <rect x="285" y="130" width="330" height="200" rx="20" ry="20" fill="rgba(234, 179, 8, 0.04)" stroke="rgba(234, 179, 8, 0.2)" stroke-width="1" stroke-dasharray="8 4"/>
+          <text x="450" y="158" text-anchor="middle" fill="rgba(234, 179, 8, 0.6)" font-size="11" font-weight="600" font-family="'Outfit', sans-serif" letter-spacing="2">HA CLUSTER</text>
+
+          <!-- Background Links (inactive) -->
+          <line x1="130" y1="140" x2="340" y2="200" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="130" y1="140" x2="340" y2="280" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="130" y1="340" x2="340" y2="280" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="560" y1="200" x2="760" y2="140" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="560" y1="280" x2="760" y2="140" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="560" y1="280" x2="760" y2="340" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="130" y1="340" x2="340" y2="200" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+          <line x1="560" y1="200" x2="760" y2="340" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+          <line x1="450" y1="380" x2="340" y2="280" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+          <line x1="450" y1="380" x2="560" y2="280" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+          <!-- Active Path: Highlighted Route (R1 → ASA-Primary → PA-Edge → Server) -->
+          <line x1="130" y1="140" x2="340" y2="200" stroke="url(#pathGlow)" stroke-width="3" filter="url(#glow)" opacity="0.9">
+            <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.5s" repeatCount="indefinite"/>
+          </line>
+          <line x1="340" y1="200" x2="560" y2="200" stroke="url(#pathGlow)" stroke-width="3" filter="url(#glow)" opacity="0.9" stroke-dasharray="4 2">
+            <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.5s" repeatCount="indefinite"/>
+          </line>
+          <line x1="560" y1="200" x2="760" y2="140" stroke="url(#pathGlow)" stroke-width="3" filter="url(#glow)" opacity="0.9" stroke-dasharray="4 2">
+            <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.5s" repeatCount="indefinite"/>
+          </line>
+
+          <!-- Animated Traffic Pulse Circles on active path -->
+          <circle r="4" fill="#F59E0B" filter="url(#glowStrong)">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M130,140 L340,200 L560,200 L760,140"/>
+          </circle>
+          <circle r="3" fill="#EF4444" filter="url(#glow)" opacity="0.7">
+            <animateMotion dur="3s" repeatCount="indefinite" path="M130,140 L340,200 L560,200 L760,140" begin="0.8s"/>
+          </circle>
+
+          <!-- Node: R1-Core (Cisco IOS) -->
+          <g>
+            <rect x="75" y="112" width="110" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#3B82F6" stroke-width="1.5"/>
+            <circle cx="95" cy="128" r="4" fill="#3B82F6"/>
+            <text x="130" y="136" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">R1-Core</text>
+            <text x="130" y="156" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Cisco IOS</text>
+          </g>
+
+          <!-- Node: SW-L3 (IOS-XR) -->
+          <g>
+            <rect x="65" y="312" width="130" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#0EA5E9" stroke-width="1.5"/>
+            <circle cx="85" cy="328" r="4" fill="#0EA5E9"/>
+            <text x="130" y="336" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">SW-L3-Dist</text>
+            <text x="130" y="356" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Cisco IOS-XR</text>
+          </g>
+
+          <!-- Node: ASA-Primary (Active) -->
+          <g>
+            <rect x="296" y="172" width="120" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#EAB308" stroke-width="2"/>
+            <circle cx="316" cy="188" r="4" fill="#22C55E"/>
+            <text x="356" y="196" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">ASA-FW1</text>
+            <text x="356" y="216" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Cisco ASA</text>
+            <rect x="375" y="175" width="38" height="16" rx="4" fill="rgba(34, 197, 94, 0.2)" stroke="rgba(34, 197, 94, 0.4)" stroke-width="0.5"/>
+            <text x="394" y="186" text-anchor="middle" fill="#22C55E" font-size="8" font-weight="700" font-family="'Outfit', sans-serif">ACTV</text>
+          </g>
+
+          <!-- Node: ASA-Standby -->
+          <g>
+            <rect x="296" y="252" width="120" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="rgba(234, 179, 8, 0.3)" stroke-width="1" opacity="0.6"/>
+            <circle cx="316" cy="268" r="4" fill="#6B7280"/>
+            <text x="356" y="276" text-anchor="middle" fill="#94A3B8" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">ASA-FW2</text>
+            <text x="356" y="296" text-anchor="middle" fill="#475569" font-size="10" font-family="'JetBrains Mono', monospace">Cisco ASA</text>
+            <rect x="375" y="255" width="38" height="16" rx="4" fill="rgba(107, 114, 128, 0.2)" stroke="rgba(107, 114, 128, 0.4)" stroke-width="0.5"/>
+            <text x="394" y="266" text-anchor="middle" fill="#6B7280" font-size="8" font-weight="700" font-family="'Outfit', sans-serif">STBY</text>
+          </g>
+
+          <!-- HA sync arrow between ASA pair -->
+          <line x1="356" y1="228" x2="356" y2="252" stroke="rgba(234, 179, 8, 0.3)" stroke-width="1" stroke-dasharray="3 3"/>
+
+          <!-- Node: PA-Edge (Palo Alto) -->
+          <g>
+            <rect x="496" y="172" width="120" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#EF4444" stroke-width="1.5"/>
+            <circle cx="516" cy="188" r="4" fill="#EF4444"/>
+            <text x="556" y="196" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">PA-Edge</text>
+            <text x="556" y="216" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Palo Alto</text>
+          </g>
+
+          <!-- Node: FortiGate-DMZ -->
+          <g>
+            <rect x="496" y="252" width="120" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#10B981" stroke-width="1.5"/>
+            <circle cx="516" cy="268" r="4" fill="#10B981"/>
+            <text x="556" y="276" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">FG-DMZ</text>
+            <text x="556" y="296" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">FortiGate</text>
+          </g>
+
+          <!-- Node: Edge-R2 -->
+          <g>
+            <rect x="705" y="112" width="110" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#8B5CF6" stroke-width="1.5"/>
+            <circle cx="725" cy="128" r="4" fill="#8B5CF6"/>
+            <text x="760" y="136" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">Edge-R2</text>
+            <text x="760" y="156" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Juniper SRX</text>
+          </g>
+
+          <!-- Node: WAN-PE -->
+          <g>
+            <rect x="705" y="312" width="110" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#EC4899" stroke-width="1.5"/>
+            <circle cx="725" cy="328" r="4" fill="#EC4899"/>
+            <text x="760" y="336" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">WAN-PE</text>
+            <text x="760" y="356" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">MPLS Provider</text>
+          </g>
+
+          <!-- Node: FTD-DC (via FMC) -->
+          <g>
+            <rect x="390" y="352" width="120" height="56" rx="10" fill="rgba(10, 15, 28, 0.95)" stroke="#F97316" stroke-width="1.5"/>
+            <circle cx="410" cy="368" r="4" fill="#F97316"/>
+            <text x="450" y="376" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" font-family="'Outfit', sans-serif">FTD-DC1</text>
+            <text x="450" y="396" text-anchor="middle" fill="#64748B" font-size="10" font-family="'JetBrains Mono', monospace">Cisco FTD</text>
+          </g>
+
+          <!-- NAT Translation Badge on active path -->
+          <g transform="translate(430, 168)">
+            <rect x="0" y="0" width="145" height="26" rx="5" fill="rgba(239, 68, 68, 0.15)" stroke="rgba(239, 68, 68, 0.5)" stroke-width="1"/>
+            <text x="73" y="17" text-anchor="middle" fill="#FCA5A5" font-size="10" font-weight="600" font-family="'JetBrains Mono', monospace">NAT 10.0.1.5→203.0.113.5</text>
+          </g>
+
+          <!-- Hit Count Badge -->
+          <g transform="translate(169, 155)">
+            <rect x="0" y="0" width="100" height="22" rx="4" fill="rgba(59, 130, 246, 0.15)" stroke="rgba(59, 130, 246, 0.4)" stroke-width="0.8"/>
+            <text x="50" y="15" text-anchor="middle" fill="#93C5FD" font-size="9" font-weight="600" font-family="'JetBrains Mono', monospace">Hits: 145,200</text>
+          </g>
+
+          <!-- Verdict Badges along active path -->
+          <g transform="translate(320, 230)">
+            <rect x="0" y="0" width="52" height="18" rx="4" fill="rgba(16, 185, 129, 0.25)" stroke="rgba(16, 185, 129, 0.5)" stroke-width="0.8"/>
+            <text x="26" y="13" text-anchor="middle" fill="#34D399" font-size="9" font-weight="700" font-family="'Outfit', sans-serif">ALLOW</text>
+          </g>
+          <g transform="translate(528, 230)">
+            <rect x="0" y="0" width="46" height="18" rx="4" fill="rgba(239, 68, 68, 0.25)" stroke="rgba(239, 68, 68, 0.5)" stroke-width="0.8"/>
+            <text x="23" y="13" text-anchor="middle" fill="#FCA5A5" font-size="9" font-weight="700" font-family="'Outfit', sans-serif">DENY</text>
+          </g>
+
+          <!-- Legend -->
+          <g transform="translate(22, 415)">
+            <rect x="0" y="0" width="260" height="32" rx="6" fill="rgba(10, 15, 28, 0.7)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <circle cx="18" cy="16" r="4" fill="#F59E0B"/>
+            <text x="30" y="20" fill="#94A3B8" font-size="9" font-family="'Inter', sans-serif">Active Path</text>
+            <circle cx="105" cy="16" r="4" fill="#22C55E"/>
+            <text x="117" y="20" fill="#94A3B8" font-size="9" font-family="'Inter', sans-serif">ALLOW</text>
+            <circle cx="168" cy="16" r="4" fill="#EF4444"/>
+            <text x="180" y="20" fill="#94A3B8" font-size="9" font-family="'Inter', sans-serif">DENY</text>
+            <rect x="215" y="10" width="12" height="12" rx="2" fill="none" stroke="rgba(234, 179, 8, 0.5)" stroke-width="1" stroke-dasharray="3 2"/>
+            <text x="233" y="20" fill="#94A3B8" font-size="9" font-family="'Inter', sans-serif">HA</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== ROUTING PROTOCOL TOPOLOGY =========== -->
+  <section id="routing-protocols" class="section" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(236, 72, 153, 0.1); color: #EC4899; border: 1px solid rgba(236, 72, 153, 0.25);">Network Intelligence</span>
+        <h2 class="section-title">Dynamic Routing Protocol<br>& Adjacency Visualization.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Move beyond static topologies. Net-Script automatically surveys your dynamic routing environments, directly mapping OSPF, BGP, and EIGRP neighbor adjacencies into interactive routing domains.</p>
+      </div>
+
+      <div class="infra-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <div class="infra-card reveal">
+          <div class="infra-icon" style="background: rgba(37, 99, 235, 0.15); color: #2563EB;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </div>
+          <h3>BGP Peering Maps</h3>
+          <p>Instantly visualize eBGP and iBGP neighbor states, ASN mappings, and route reflector clusters across your enterprise and WAN edges.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.1s">
+          <div class="infra-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-green);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 22h20L12 2z"/><path d="M12 10v4"/><circle cx="12" cy="17" r="1"/></svg>
+          </div>
+          <h3>OSPF Area Visualization</h3>
+          <p>See your exact OSPF Area 0 backbones and stub areas. The engine identifies DR/BDR roles and highlights broken adjacencies in real time.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.2s">
+          <div class="infra-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-yellow);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>EIGRP Autonomous Systems</h3>
+          <p>Easily track EIGRP neighbors, K-value mismatches, and AS boundaries, keeping your internal routing topology perfectly verified.</p>
+        </div>
+
+        <div class="infra-card reveal" style="transition-delay: 0.3s">
+          <div class="infra-icon" style="background: rgba(236, 72, 153, 0.15); color: #EC4899;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+          </div>
+          <h3>Cross-Vendor Discovery</h3>
+          <p>A unified routing map whether you use Cisco IOS/XR, Palo Alto, FortiGate, or Juniper SRX. Protocol data is normalized into a vendor-agnostic graph.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== SOLUTIONS =========== -->
+  <section id="solutions" class="section solutions-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Solutions</span>
+        <h2 class="section-title">Built for Every Role<br>in Your Security Team</h2>
+      </div>
+
+      <div class="solutions-grid">
+        <div id="sol-engineers" class="solution-card reveal">
+          <div class="solution-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+          </div>
+          <h3>Network Engineers</h3>
+          <p>Stop spending hours tracing connectivity problems manually. Net-Script traces paths, identifies blockers, and generates the fix — in seconds, not hours.</p>
+          <ul class="solution-benefits">
+            <li>Instant path tracing across any topology</li>
+            <li>Automated ACL generation per vendor</li>
+            <li>Multi-device bulk operations</li>
+          </ul>
+        </div>
+
+        <div id="sol-soc" class="solution-card reveal">
+          <div class="solution-icon soc">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Security Operations (SOC)</h3>
+          <p>Know exactly which firewall is blocking traffic, which rule is responsible, and what the correct fix is — without digging through logs across 10 different management consoles.</p>
+          <ul class="solution-benefits">
+            <li>Per-hop traffic verdict with rule references</li>
+            <li>NAT-aware policy evaluation</li>
+            <li>Full audit trail for all changes</li>
+          </ul>
+        </div>
+
+        <div id="sol-ciso" class="solution-card reveal">
+          <div class="solution-icon enterprise">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0h2m-2 0H5m0 0H3"/><path d="M9 21V9h6v12"/></svg>
+          </div>
+          <h3>Enterprise IT / CISOs</h3>
+          <p>Reduce human error in policy changes. Get audit-ready change history. Deploy consistent security policies across all vendors with a single workflow.</p>
+          <ul class="solution-benefits">
+            <li>Consistent multi-vendor policy enforcement</li>
+            <li>Docker-based, deploy anywhere</li>
+            <li>Role-based access control</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== ARCHITECTURE =========== -->
+  <section id="architecture" class="section architecture-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Architecture</span>
+        <h2 class="section-title">Enterprise-Grade.<br>Simple to Deploy.</h2>
+        <p class="section-subtitle">Three-tier architecture, fully containerized. Deploy on-premise, on any cloud, or in your lab.</p>
+      </div>
+
+      <div class="arch-diagram reveal">
+        <div class="arch-layer frontend">
+          <div class="arch-layer-label">Frontend</div>
+          <div class="arch-box">React 18 + Vite<br><span class="arch-port">Port 3000</span></div>
+        </div>
+        <div class="arch-arrow">
+          <span class="arch-arrow-label">HTTP/REST</span>
+          <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="arch-layer backend">
+          <div class="arch-layer-label">Backend</div>
+          <div class="arch-box">Flask (Python)<br><span class="arch-port">Port 5000</span></div>
+        </div>
+        <div class="arch-arrow">
+          <span class="arch-arrow-label">SQL</span>
+          <svg viewBox="0 0 60 20" fill="none"><path d="M0 10h55M45 2l12 8-12 8" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="arch-layer db">
+          <div class="arch-layer-label">Database</div>
+          <div class="arch-box">PostgreSQL<br><span class="arch-port">Port 5432</span></div>
+        </div>
+        <div class="arch-arrow vertical-arrow">
+          <span class="arch-arrow-label">SSH / API</span>
+          <svg viewBox="0 0 20 60" fill="none"><path d="M10 0v55M2 45l8 12 8-12" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="arch-layer devices">
+          <div class="arch-layer-label">Network Devices</div>
+          <div class="arch-devices-row">
+            <div class="arch-device">Cisco IOS</div>
+            <div class="arch-device">Cisco ASA</div>
+            <div class="arch-device">FTD/FMC</div>
+            <div class="arch-device">Palo Alto</div>
+            <div class="arch-device">FortiGate</div>
+            <div class="arch-device">Juniper SRX</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-features reveal">
+        <div class="arch-feat">
+          <span class="arch-feat-icon">🐳</span>
+          <span>Docker Compose — one command startup</span>
+        </div>
+        <div class="arch-feat">
+          <span class="arch-feat-icon">☁️</span>
+          <span>Cloud-ready (AWS, Azure, GCP)</span>
+        </div>
+        <div class="arch-feat">
+          <span class="arch-feat-icon">🔒</span>
+          <span>JWT authentication + bcrypt passwords</span>
+        </div>
+        <div class="arch-feat">
+          <span class="arch-feat-icon">📊</span>
+          <span>PostgreSQL + SQLAlchemy ORM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FUTURE INNOVATIONS ROADMAP =========== -->
+  <section id="innovations" class="section innovations-section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid rgba(255, 255, 255, 0.05); border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" style="background: rgba(168, 85, 247, 0.1); color: #A855F7; border: 1px solid rgba(168, 85, 247, 0.25);">Future Roadmap</span>
+        <h2 class="section-title">Next-Generation Enhancements.</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Our engineering roadmap is aggressively moving beyond static automation towards fully dynamic, traffic-aware simulation environments.</p>
+      </div>
+
+      <div class="roadmap-timeline reveal">
+        <div class="roadmap-item">
+          <div class="roadmap-icon">🚀</div>
+          <div class="roadmap-content">
+            <h4>"What-If" Shadow Simulations (Q3 2026)</h4>
+            <p>Simulate proposed rule changes against historical traffic to guarantee zero downtime before an engineer ever touches the "Provision" button.</p>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-icon">🚥</div>
+          <div class="roadmap-content">
+            <h4>Traffic-Based Rule Validation (Q4 2026)</h4>
+            <p>Native integration with NetFlow/sFlow collectors to actively correlate live traffic against provisioned firewall rules, perfectly identifying unused legacy policies.</p>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-icon">🏛️</div>
+          <div class="roadmap-content">
+            <h4>Multi-Tenant Domain Scoping (Q1 2027)</h4>
+            <p>Complete tenant isolation and domain mapping across devices, policies, and users, tailored for MSSPs and large federated organizations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== CTA SECTION =========== -->
+  <section id="contact" class="section cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="cta-glow"></div>
+        <h2 class="cta-title">Ready to Automate<br>Your Network Security?</h2>
+        <p class="cta-subtitle">Join the teams using Net-Script to trace paths, analyze policies, and provision controls — across every vendor in their network.</p>
+
+        <form class="cta-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Work Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="jane@company.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactCompany">Company</label>
+              <input type="text" id="contactCompany" name="company" placeholder="Acme Corp" />
+            </div>
+            <div class="form-group">
+              <label for="contactRole">Role</label>
+              <select id="contactRole" name="role">
+                <option value="">Select your role</option>
+                <option>Network Engineer</option>
+                <option>Security Engineer / SOC</option>
+                <option>Network Architect</option>
+                <option>IT Manager / CISO</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group form-group-full">
+            <label for="contactMessage">Tell us about your environment</label>
+            <textarea id="contactMessage" name="message" placeholder="How many devices? Which vendors? What's the main pain point?" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">
+            <span>Request Your Demo</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3.5 8h9m-4-4.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✅ Thank you! We'll be in touch within 24 hours.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== ABOUT =========== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-tag">About Net-Script</span>
+          <h2 class="section-title">Built by Network Engineers,<br>for Network Engineers.</h2>
+          <p>Net-Script was created to solve real problems in real multi-vendor enterprise networks. Every feature was built and validated in a live lab environment with actual Cisco, Palo Alto, FortiGate, and Juniper hardware.</p>
+          <p>The platform is built with a strict zero-regression policy — every code change is validated against 1,500+ automated tests before release.</p>
+
+          <div class="about-metrics">
+            <div class="about-metric">
+              <span class="about-metric-num">1,563</span>
+              <span class="about-metric-label">Automated tests</span>
+            </div>
+            <div class="about-metric">
+              <span class="about-metric-num">7</span>
+              <span class="about-metric-label">Vendors natively supported</span>
+            </div>
+            <div class="about-metric">
+              <span class="about-metric-num">242</span>
+              <span class="about-metric-label">NAT test cases</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-tech reveal">
+          <h3>Tech Stack</h3>
+          <div class="tech-grid">
+            <div class="tech-item">
+              <div class="tech-icon">⚛️</div>
+              <span class="tech-name">React 18</span>
+              <span class="tech-desc">Frontend</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-icon">🐍</div>
+              <span class="tech-name">Flask / Python</span>
+              <span class="tech-desc">Backend API</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-icon">🐘</div>
+              <span class="tech-name">PostgreSQL</span>
+              <span class="tech-desc">Database</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-icon">🐳</div>
+              <span class="tech-name">Docker</span>
+              <span class="tech-desc">Containerized</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-icon">🔑</div>
+              <span class="tech-name">JWT + bcrypt</span>
+              <span class="tech-desc">Auth &amp; Security</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-icon">🔌</div>
+              <span class="tech-name">Netmiko / PyEZ</span>
+              <span class="tech-desc">Device Connectivity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo" style="text-decoration: none;">
+            <svg viewBox="0 0 52 40" height="38" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 6px;">
+              <!-- Left Figure -->
+              <circle cx="12" cy="13" r="4" fill="#94A3B8"/>
+              <path d="M6 36 V 26 Q 6 19 12 19 Q 18 19 18 26 V 36 Z" fill="#94A3B8"/>
+              <path d="M12 19 L 12 36" stroke="#0A0E1A" stroke-width="2"/>
+              <polygon points="10.5,21 13.5,21 12.5,29 11.5,29" fill="#E53E3E" />
+
+              <!-- Right Figure -->
+              <circle cx="40" cy="13" r="4" fill="#94A3B8"/>
+              <path d="M34 36 V 26 Q 34 19 40 19 Q 46 19 46 26 V 36 Z" fill="#94A3B8"/>
+              <path d="M40 19 L 40 36" stroke="#0A0E1A" stroke-width="2"/>
+              <polygon points="38.5,21 41.5,21 40.5,29 39.5,29" fill="#E53E3E" />
+
+              <!-- Center Figure -->
+              <circle cx="26" cy="8" r="5" fill="#F8FAFC"/>
+              <path d="M18 36 V 22 Q 18 14 26 14 Q 34 14 34 22 V 36 Z" fill="#F8FAFC"/>
+              <path d="M26 14 L 26 36" stroke="#0A0E1A" stroke-width="2.5"/>
+              <polygon points="24,16 28,16 26.5,27 25.5,27" fill="#E53E3E"/>
+            </svg>
+            <span class="logo-text" style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; font-weight: 800; letter-spacing: -0.02em; color: #F8FAFC;">
+              <span style="color: #E53E3E;">N</span>et-<span style="color: #E53E3E;">S</span>cript
+            </span>
+          </a>
+          <p class="footer-tagline">CyberSecurity Automation Platform</p>
+          <p class="footer-desc">Enterprise-grade multi-vendor network security automation for path tracing, traffic analysis, and policy provisioning.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#features">PathFinder</a></li>
+            <li><a href="#features">Traffic Analyzer</a></li>
+            <li><a href="#features">Policy Provisioning</a></li>
+            <li><a href="#connectivity-requests">Connectivity Requests</a></li>
+            <li><a href="#vendors">Vendor Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Compliance</h4>
+          <ul>
+            <li><a href="#dr-sync">DR Sync</a></li>
+            <li><a href="#policy-drift">Policy Drift</a></li>
+            <li><a href="#policy-optimizer">Policy Optimizer</a></li>
+            <li><a href="#governance">Enterprise Governance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#solutions">Network Engineers</a></li>
+            <li><a href="#solutions">Security Operations</a></li>
+            <li><a href="#solutions">Enterprise IT</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Request Demo</a></li>
+            <li><a href="http://localhost:3000" target="_blank">Launch App</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Net-Script CyberSecurity Automation Platform. All rights reserved.</p>
+        <p class="footer-build">Built with ❤️ for Network and Security Automation</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

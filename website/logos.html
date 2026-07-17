@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Net-Script Logo Options</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0A0E1A; /* Match website background */
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    
+    .header {
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      max-width: 900px;
+      width: 100%;
+      padding: 20px;
+    }
+    
+    .card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.3s;
+    }
+    
+    .card:hover {
+      border-color: #2563EB;
+      background: rgba(37, 99, 235, 0.05);
+    }
+    
+    .card-title {
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+      color: #94A3B8;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    /* Logo Wrapper */
+    .logo-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo-text {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #F8FAFC;
+    }
+    
+    .text-red { color: #E53E3E; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1 style="font-family: 'Outfit', sans-serif;">Logo Concept Gallery</h1>
+    <p style="color: #94A3B8;">Select your preferred logo style. We can adjust the colors instantly.</p>
+  </div>
+
+  <div class="grid">
+    
+    <!-- Option 1: The Geometric Original (What you saw earlier) -->
+    <div class="card">
+      <div class="card-title">Option 1: Geometric Minimalist</div>
+      <div class="logo-wrapper">
+        <svg viewBox="0 0 52 40" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Left Figure -->
+          <circle cx="12" cy="13" r="4" fill="#94A3B8"/>
+          <path d="M6 36 V 26 Q 6 19 12 19 Q 18 19 18 26 V 36 Z" fill="#94A3B8"/>
+          <path d="M12 19 L 12 36" stroke="#0A0E1A" stroke-width="2"/>
+          <polygon points="10.5,21 13.5,21 12.5,29 11.5,29" fill="#E53E3E" />
+          <!-- Right Figure -->
+          <circle cx="40" cy="13" r="4" fill="#94A3B8"/>
+          <path d="M34 36 V 26 Q 34 19 40 19 Q 46 19 46 26 V 36 Z" fill="#94A3B8"/>
+          <path d="M40 19 L 40 36" stroke="#0A0E1A" stroke-width="2"/>
+          <polygon points="38.5,21 41.5,21 40.5,29 39.5,29" fill="#E53E3E" />
+          <!-- Center Figure -->
+          <circle cx="26" cy="8" r="5" fill="#F8FAFC"/>
+          <path d="M18 36 V 22 Q 18 14 26 14 Q 34 14 34 22 V 36 Z" fill="#F8FAFC"/>
+          <path d="M26 14 L 26 36" stroke="#0A0E1A" stroke-width="2.5"/>
+          <polygon points="24,16 28,16 26.5,27 25.5,27" fill="#E53E3E"/>
+        </svg>
+        <div class="logo-text"><span class="text-red">N</span>et-<span class="text-red">S</span>cript</div>
+      </div>
+    </div>
+
+    <!-- Option 2: The Network Team -->
+    <div class="card">
+      <div class="card-title">Option 2: Network Connectivity</div>
+      <div class="logo-wrapper">
+        <svg viewBox="0 0 52 40" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Network Lines -->
+          <path d="M12 12 L 26 8 L 40 12" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="2 2"/>
+          <!-- Figures -->
+          <circle cx="12" cy="12" r="3.5" fill="#3B82F6"/>
+          <path d="M7 36 Q 7 24 12 24 Q 17 24 17 36 Z" fill="#94A3B8"/>
+          <polygon points="11,24 13,24 12,30" fill="#E53E3E" />
+          <circle cx="40" cy="12" r="3.5" fill="#3B82F6"/>
+          <path d="M35 36 Q 35 24 40 24 Q 45 24 45 36 Z" fill="#94A3B8"/>
+          <polygon points="39,24 41,24 40,30" fill="#E53E3E" />
+          <circle cx="26" cy="8" r="4.5" fill="#3B82F6"/>
+          <path d="M19 36 Q 19 20 26 20 Q 33 20 33 36 Z" fill="#F8FAFC"/>
+          <polygon points="24.5,20 27.5,20 26,28" fill="#E53E3E" />
+        </svg>
+        <div class="logo-text"><span class="text-red">N</span>et-<span class="text-red">S</span>cript</div>
+      </div>
+    </div>
+
+    <!-- Option 3: The Security Shield -->
+    <div class="card">
+      <div class="card-title">Option 3: Abstract Shield</div>
+      <div class="logo-wrapper">
+        <svg viewBox="0 0 52 52" height="52" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: -4px;">
+          <!-- Shield -->
+          <path d="M26 2 L 48 10 V 26 C 48 38 35 48 26 50 C 17 48 4 38 4 26 V 10 L 26 2 Z" stroke="#2563EB" stroke-width="2" fill="rgba(37,99,235,0.05)"/>
+          <!-- Figures -->
+          <circle cx="14" cy="22" r="3" fill="#94A3B8"/>
+          <path d="M9 40 Q 9 28 14 28 Q 19 28 19 40 Z" fill="#94A3B8"/>
+          <circle cx="38" cy="22" r="3" fill="#94A3B8"/>
+          <path d="M33 40 Q 33 28 38 28 Q 43 28 43 40 Z" fill="#94A3B8"/>
+          <circle cx="26" cy="14" r="4" fill="#F8FAFC"/>
+          <path d="M19 42 Q 19 24 26 24 Q 33 24 33 42 Z" fill="#F8FAFC"/>
+          <polygon points="24.5,25 27.5,25 26,32" fill="#E53E3E" />
+        </svg>
+        <div class="logo-text"><span class="text-red">N</span>et-<span class="text-red">S</span>cript</div>
+      </div>
+    </div>
+
+    <!-- Option 4: The Automation Cycle -->
+    <div class="card">
+      <div class="card-title">Option 4: Automation Cycle</div>
+      <div class="logo-wrapper">
+        <svg viewBox="0 0 56 46" height="50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Swoosh -->
+          <path d="M 12 40 A 24 16 0 1 1 44 40 L 48 36 M 44 40 L 38 38" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 44 6 A 24 16 0 0 1 12 6 L 8 10 M 12 6 L 18 8" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Figures -->
+          <circle cx="16" cy="18" r="3" fill="#94A3B8"/>
+          <path d="M11 36 Q 11 26 16 26 Q 21 26 21 36 Z" fill="#94A3B8"/>
+          <polygon points="15,26 17,26 16,32" fill="#E53E3E" />
+          <circle cx="40" cy="18" r="3" fill="#94A3B8"/>
+          <path d="M35 36 Q 35 26 40 26 Q 45 26 45 36 Z" fill="#94A3B8"/>
+          <polygon points="39,26 41,26 40,32" fill="#E53E3E" />
+          <circle cx="28" cy="13" r="4" fill="#F8FAFC"/>
+          <path d="M21 38 Q 21 22 28 22 Q 35 22 35 38 Z" fill="#F8FAFC"/>
+          <polygon points="26,23 30,23 28,31" fill="#E53E3E" />
+        </svg>
+        <div class="logo-text"><span class="text-red">N</span>et-<span class="text-red">S</span>cript</div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
